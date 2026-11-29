@@ -4,8 +4,7 @@ A live **AWS cloud quiz arena**. Players join a timed challenge, answer AWS ques
 
 **Live demo:** https://quest-beings.nazath-aws-journey.online
 
-<!-- Add screenshots here: home page, quiz, leaderboard, results -->
-<!-- ![Home](docs/home.png) ![Quiz](docs/quiz.png) ![Leaderboard](docs/leaderboard.png) -->
+
 
 ## Features
 
@@ -61,7 +60,7 @@ Requirements: Python 3.11+, Docker.
 
 ```bash
 # 1. Clone
-git clone <your-repo-url>
+git clone https://github.com/nazzzuto/Quest-Beings.git
 cd Quest-Beings
 
 # 2. Virtual environment and dependencies
